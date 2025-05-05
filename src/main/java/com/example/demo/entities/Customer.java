@@ -27,23 +27,23 @@ public class Customer {
     @Column(name = "customer_id")
     private Long id;
 
-    @NotBlank(message = "First name is mandatory")
+    @NotBlank(message = "First name is required.")
     @Column(name = "customer_first_name")
     private String firstName;
 
-    @NotBlank(message = "Last Name is mandatory")
+    @NotBlank(message = "Last Name is required")
     @Column(name = "customer_last_name")
     private String lastName;
 
-    @NotBlank(message = "Address is mandatory")
+    @NotBlank(message = "Address is required")
     @Column(name = "address")
     private String address;
 
-    @NotBlank(message = "Postal Code is mandatory")
+    @NotBlank(message = "Postal Code is required")
     @Column(name = "postal_code")
     private String postal_code;
 
-    @NotBlank(message = "Phone number is mandatory")
+    @NotBlank(message = "Phone number is required")
     @Column(name = "phone")
     private String phone;
 
